@@ -17,6 +17,15 @@ A retail store chain tracks daily sales transactions — order details, customer
 - Customer preference patterns
 - Techniques: joins, CTEs, subqueries, aggregations, and window functions
 
+## Key findings (computed from `sales-store.csv`)
+
+- **2,005 transactions** across calendar 2023, from **472 unique customers**
+- **Operations leak:** only **478 orders (23.8%)** were delivered; **49.2%** were cancelled or returned and **26.9%** sat pending — the single biggest revenue risk in the data
+- **Delivered revenue:** 15,269,896 (dataset currency units), average delivered order value 31,945
+- **Top category by delivered revenue:** Furniture (3,221,917), followed by Groceries (2,715,137) and Books (2,699,486)
+- **Top products by delivered revenue:** Sofa (729,248), Dining Table (726,617), Wardrobe (714,890)
+- **Payment mix (delivered):** EMI leads (97 orders), then Cash (83) and cards/UPI
+
 ## Repository contents
 
 - `Sales_store.sql` — the analysis queries, organized by question
